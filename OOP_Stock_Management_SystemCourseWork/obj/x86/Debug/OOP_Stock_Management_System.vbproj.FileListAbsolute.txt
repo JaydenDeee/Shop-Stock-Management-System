@@ -1,0 +1,9 @@
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\bin\Debug\OOP_Stock_Management_System.exe
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\bin\Debug\OOP_Stock_Management_System.pdb
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\bin\Debug\OOP_Stock_Management_System.xml
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\obj\x86\Debug\OOP_Stock_Management_System.Form1.resources
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\obj\x86\Debug\OOP_Stock_Management_System.Resources.resources
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\obj\x86\Debug\OOP_Stock_Management_System.vbproj.GenerateResource.Cache
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\obj\x86\Debug\OOP_Stock_Management_System.exe
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\obj\x86\Debug\OOP_Stock_Management_System.xml
+C:\Users\DeiTutuA10204\AppData\Local\Temporary Projects\OOP_Stock_Management_System\obj\x86\Debug\OOP_Stock_Management_System.pdb

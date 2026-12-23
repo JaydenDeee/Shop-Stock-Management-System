@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D8F780F7-34A8-44C4-ACC3-AA5FF39D7BCC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>OOP_Stock_Management_System.My.MyApplication</StartupObject>
+    <RootNamespace>OOP_Stock_Management_System</RootNamespace>
+    <AssemblyName>OOP_Stock_Management_SystemCourseWork</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>OOP_Stock_Management_SystemCourseWork.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>OOP_Stock_Management_SystemCourseWork.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddOrderForm.Designer.vb">
+      <DependentUpon>AddOrderForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddOrderForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddProdForm.Designer.vb">
+      <DependentUpon>AddProdForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddProdForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddSoldOutStockForm.Designer.vb">
+      <DependentUpon>AddSoldOutStockForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddSoldOutStockForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddInventoryStockForm.Designer.vb">
+      <DependentUpon>AddInventoryStockForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddInventoryStockForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllTablesForm.Designer.vb">
+      <DependentUpon>AllTablesForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AllTablesForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditOrderForm.Designer.vb">
+      <DependentUpon>EditOrderForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EditOrderForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditProdForm.Designer.vb">
+      <DependentUpon>EditProdForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EditProdForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditSoldOutStockForm.Designer.vb">
+      <DependentUpon>EditSoldOutStockForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EditSoldOutStockForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditInventoryStockForm.Designer.vb">
+      <DependentUpon>EditInventoryStockForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EditInventoryStockForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EnableEditing.Designer.vb">
+      <DependentUpon>EnableEditing.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EnableEditing.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Ordered Products.vb" />
+    <Compile Include="Previous Users.Designer.vb">
+      <DependentUpon>Previous Users.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Previous Users.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Session.vb" />
+    <Compile Include="Products.vb" />
+    <Compile Include="SoldOutStock.vb" />
+    <Compile Include="Verification Box.Designer.vb">
+      <DependentUpon>Verification Box.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Verification Box.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InventoryStock.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AddOrderForm.resx">
+      <DependentUpon>AddOrderForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddProdForm.resx">
+      <DependentUpon>AddProdForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddSoldOutStockForm.resx">
+      <DependentUpon>AddSoldOutStockForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddInventoryStockForm.resx">
+      <DependentUpon>AddInventoryStockForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllTablesForm.resx">
+      <DependentUpon>AllTablesForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditOrderForm.resx">
+      <DependentUpon>EditOrderForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditProdForm.resx">
+      <DependentUpon>EditProdForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditSoldOutStockForm.resx">
+      <DependentUpon>EditSoldOutStockForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditInventoryStockForm.resx">
+      <DependentUpon>EditInventoryStockForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnableEditing.resx">
+      <DependentUpon>EnableEditing.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Previous Users.resx">
+      <DependentUpon>Previous Users.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Verification Box.resx">
+      <DependentUpon>Verification Box.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
